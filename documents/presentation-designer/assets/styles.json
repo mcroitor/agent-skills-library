@@ -1,20 +1,54 @@
 {
+  "modern": {
+    "description": "Default. Dark title/section slides, light content slides, emerald accent, rounded cards, code panels.",
+    "font": "Calibri",
+    "mono": "Consolas",
+    "title_mode": "dark",
+    "content_mode": "light",
+    "accent": "#0FA37A",
+    "accent2": "#F2A93B",
+    "on_accent": "#FFFFFF",
+    "light": { "bg": "#FFFFFF", "text": "#0F1B1F", "muted": "#5B6B70", "surface": "#EEF3F2" },
+    "dark":  { "bg": "#0F1B1F", "text": "#FFFFFF", "muted": "#8DA2A8", "surface": "#16282D" },
+    "code":  { "bg": "#16282D", "text": "#FFFFFF", "muted": "#8DA2A8" }
+  },
   "academic": {
-    "description": "Default. Printed-paper look with blue-ink text.",
-    "background": "#FFFBF0",
-    "foreground": "#000F55",
-    "font": "JetBrains Mono"
+    "description": "Printed-paper look: warm paper background, blue ink, serif headings feel via Cambria.",
+    "font": "Cambria",
+    "mono": "Consolas",
+    "title_mode": "dark",
+    "content_mode": "light",
+    "accent": "#2A4BD7",
+    "accent2": "#F2B84B",
+    "on_accent": "#FFFFFF",
+    "light": { "bg": "#FFFBF0", "text": "#000F55", "muted": "#5A6290", "surface": "#F4EEDC" },
+    "dark":  { "bg": "#000F55", "text": "#FFFFFF", "muted": "#9AA6E0", "surface": "#0A1F70" },
+    "code":  { "bg": "#000F55", "text": "#FFFFFF", "muted": "#9AA6E0" }
   },
   "dark": {
-    "description": "Dark blue background with white text. For projectors and dark lecture halls.",
-    "background": "#000F55",
-    "foreground": "#FFFFFF",
-    "font": "JetBrains Mono"
+    "description": "Everything dark. For projectors and dark lecture halls.",
+    "font": "Calibri",
+    "mono": "Consolas",
+    "title_mode": "dark",
+    "content_mode": "dark",
+    "accent": "#3DDBB0",
+    "accent2": "#F2A93B",
+    "on_accent": "#0B1220",
+    "light": { "bg": "#FFFFFF", "text": "#0B1220", "muted": "#5B6B70", "surface": "#EEF3F2" },
+    "dark":  { "bg": "#0B1220", "text": "#FFFFFF", "muted": "#94A3B8", "surface": "#162033" },
+    "code":  { "bg": "#060B16", "text": "#FFFFFF", "muted": "#94A3B8" }
   },
   "minimal": {
-    "description": "Clean white background with black text. Print-friendly.",
-    "background": "#FFFFFF",
-    "foreground": "#000000",
-    "font": "JetBrains Mono"
+    "description": "Clean white slides, black text, grey cards. Print-friendly.",
+    "font": "Calibri",
+    "mono": "Consolas",
+    "title_mode": "light",
+    "content_mode": "light",
+    "accent": "#111111",
+    "accent2": "#B45309",
+    "on_accent": "#FFFFFF",
+    "light": { "bg": "#FFFFFF", "text": "#000000", "muted": "#666666", "surface": "#F2F2F2" },
+    "dark":  { "bg": "#111111", "text": "#FFFFFF", "muted": "#A3A3A3", "surface": "#222222" },
+    "code":  { "bg": "#1E1E1E", "text": "#FFFFFF", "muted": "#9A9A9A" }
   }
 }
