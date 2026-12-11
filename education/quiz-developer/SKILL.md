@@ -33,7 +33,7 @@ Prioritize in this order when trade-offs conflict; if two priorities are equally
 6. **Balance difficulty** - mix recall, application, and analysis questions
 7. **Provide answer keys** - correct answers with short explanations
 8. **Check alignment and coverage** - ensure each item maps to outcomes and major topics are represented
-9. **Review clarity** - remove ambiguity and keep wording consistent
+9. **Review clarity** - remove ambiguity, keep wording consistent, and check that correct and incorrect options are comparable in length without sacrificing accuracy or clarity
 
 ## Input Recovery Rules
 - Infer a minimal question blueprint when objectives are incomplete and mark assumptions

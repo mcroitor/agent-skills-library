@@ -4,7 +4,7 @@ description: Helps to create a Markdown presentation from a scientific paper or 
 compatibility: Python 3.8+ with python-pptx (pip install python-pptx)
 metadata:
   author: Mihail Croitor
-  version: "1.3"
+  version: "1.4"
 ---
 
 # Presentation Designer
@@ -33,7 +33,7 @@ Designs structured slide decks from dense source material (papers, lessons) usin
 4. **Populate Slide Content** - Fill the ASCII boxes with concise, high-impact text. Avoid overcrowding slides; use keywords and short phrases.
 5. **Draft Speaker Comments** - Write detailed explanations under each slide using the `__Comment:__` syntax. These comments should contain the narrative that the presenter will actually speak.
 6. **Review and Refine** - Ensure a smooth transition between slides and that the visual balance of the ASCII boxes is maintained.
-7. **Convert Markdown to PPTX** - Run `python scripts/md2pptx.py presentation.md [output.pptx] [--style NAME]` to generate a PowerPoint file. The `--style` flag selects a visual theme (`academic` by default, or `dark` / `minimal` — see [Presentation Styles](#presentation-styles)).
+7. **Convert Markdown to PPTX** - Run `python scripts/md2pptx.py presentation.md [output.pptx] [--style NAME]` to generate a PowerPoint file. The `--style` flag selects a visual theme (`modern` by default, or `academic` / `dark` / `minimal` — see [Presentation Styles](#presentation-styles)).
 8. **Convert PPTX to Markdown** - Run `python scripts/pptx2md.py presentation.pptx` to extract slides into Markdown. Review and manually restore ASCII layout and comments if needed.
 
 ## Tools and Practices
@@ -53,16 +53,28 @@ Designs structured slide decks from dense source material (papers, lessons) usin
 
 ## Presentation Styles
 
-The `md2pptx.py` script applies a visual style to every slide (background fill, text color, and font). Styles are defined in `assets/styles.json` and selected with the `--style` flag. **`academic` is the default.**
+`md2pptx.py` renders 16:9 slides in a card-based design: dark title/section slides (auto-numbered `01`, `02`, ...), content slides with rounded cards, dark code panels, native tables, a footer with the deck title and slide number. Styles live in `assets/styles.json` and are selected with `--style`. **`modern` is the default.**
 
-| Style      | Background | Foreground | Font           | Intended use                          |
-| ---------- | ---------- | ---------- | -------------- | ------------------------------------- |
-| `academic` | `#FFFBF0`  | `#000F55`  | JetBrains Mono | Default. Printed-paper look, blue ink |
-| `dark`     | `#000F55`  | `#FFFFFF`  | JetBrains Mono | Projectors, dark lecture halls        |
-| `minimal`  | `#FFFFFF`  | `#000000`  | JetBrains Mono | Clean, print-friendly                 |
+| Style      | Title/section | Content slides | Fonts (text / code) | Intended use                           |
+| ---------- | ------------- | -------------- | ------------------- | -------------------------------------- |
+| `modern`   | dark          | white + grey cards | Calibri / Consolas | Default. Emerald accent, general use |
+| `academic` | dark blue     | warm paper, blue ink | Cambria / Consolas | Printed-paper look                  |
+| `dark`     | dark          | dark           | Calibri / Consolas  | Projectors, dark lecture halls         |
+| `minimal`  | white         | white          | Calibri / Consolas  | Clean, print-friendly                  |
 
-- **Font fallback**: `JetBrains Mono` is set on every text run. PPTX stores a single font name per run, so no fallback chain is encoded. If the font is not installed on the viewer's machine, PowerPoint substitutes its own default font. Install JetBrains Mono on machines that open the deck for the intended look.
-- **Adding a style**: Add a new entry to `assets/styles.json` with `background`, `foreground` (hex), and `font` keys; it becomes available to `--style` automatically.
+- **Fonts**: Calibri, Cambria and Consolas ship with Office. A different font name in `styles.json` is written as-is; if it is missing on the viewer's machine PowerPoint substitutes it.
+- **Adding a style**: copy an entry in `assets/styles.json` and change colours (`light`, `dark`, `code` palettes with `bg`/`text`/`muted`/`surface`, plus `accent`, `accent2`, `title_mode`, `content_mode`). Legacy styles with only `background`, `foreground` and `font` still work.
+
+## Writing Slide Content for the Converter
+
+Inside the ASCII box, `content` and `two-columns` slides are laid out automatically (font size 22 -> 14 pt is chosen to fit; a warning is printed if it cannot):
+
+- A plain line followed by `- ` bullets (or ending in `:`) starts a card with that heading. 1 block = full width, 2-3 = columns, 4+ = grid.
+- `- item` is a bullet, `  - item` a sub-bullet, `1. item` a numbered item. `Label: text` gets a bold label; `**bold**` and `` `code` `` work inline. A line indented by 2+ spaces continues the previous item.
+- **Code**: put lines between two `~~~` lines (optionally `~~~yaml`), or start a line with `$ `, or wrap it in backticks. A line ending in `:` right before code becomes the code card label.
+- **Table**: consecutive lines with ` | ` between cells; an optional `--- | ---` row is ignored.
+- A short closing paragraph after the cards becomes a dark call-out strip.
+- Title and section slides use the style's left-aligned layout; `<<`, `>>`, `=` markers are honoured in content text only. The last slide, if it is a section slide, is treated as the closing slide (no number).
 
 ## Best Practices
 
@@ -96,8 +108,8 @@ The `md2pptx.py` script applies a visual style to every slide (background fill, 
 
 ## Limitations
 
-- **Fixed layout**: Slides are rendered at a fixed size with no text auto-fitting; content longer than the 15-line box may overflow or be clipped in the PPTX export.
-- **Text only**: Images, tables, charts, and embedded media are not supported; the ASCII format is text-only.
+- **Estimated fit**: The converter estimates text size to pick a font; very dense slides may still overflow, in which case a warning is printed — split the slide.
+- **No images or charts**: Text, code blocks and tables are supported; images, charts and embedded media are not.
 - **Borders are presentational**: ASCII box borders and structure are discarded when converting to PPTX; only inner text, alignment, and the single/two-column layout are rendered.
 - **Lossy PPTX conversion**: `pptx2md.py` restores a best-effort ASCII approximation; always review and adjust the output.
 

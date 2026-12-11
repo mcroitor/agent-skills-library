@@ -305,7 +305,15 @@
 - Таблица критериев и архитектура уровней
 - Калибровка дескрипторов и проверка качества
 
-#### 5.5. Quiz Developer (`education/quiz-developer/SKILL.md`) ⭐ производный от Curriculum Developer
+#### 5.5. Essay Grader (`education/essay-grader/SKILL.md`)
+
+Оценивание эссе по заданию и предоставленной рубрике с опорой на текст ответа.
+
+- Баллы по каждому критерию и обоснование оценки
+- Расчет итогового результата по правилам рубрики
+- Краткие обоснования с опорой на текст в Markdown или JSON
+
+#### 5.6. Quiz Developer (`education/quiz-developer/SKILL.md`) ⭐ производный от Curriculum Developer
 
 Разработка квизов/экзаменов, создание банка вопросов и практических тестов на базе исходного материала.
 
@@ -314,7 +322,7 @@
 - Проектирование single choice и multiple select вопросов
 - Ответы и объяснения
 
-#### 5.6. Educational Content Reviewer (`education/educational-content-reviewer/SKILL.md`)
+#### 5.7. Educational Content Reviewer (`education/educational-content-reviewer/SKILL.md`)
 
 Проверка учебных материалов на ясность, точность, структуру и педагогическое качество.
 
@@ -322,7 +330,7 @@
 - Проверка покрытия и структуры
 - Приоритизация правок
 
-#### 5.7. Course Localization Specialist (`education/course-localization-specialist/SKILL.md`) ⭐ производный от Educational Content Reviewer
+#### 5.8. Course Localization Specialist (`education/course-localization-specialist/SKILL.md`) ⭐ производный от Educational Content Reviewer
 
 Локализация курсов и учебных материалов под другой язык и региональный контекст.
 

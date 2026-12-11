@@ -305,7 +305,15 @@ Rubric design for observable criteria, level descriptors, and calibrated scoring
 - Criteria table and level architecture
 - Descriptor calibration and quality checks
 
-#### 5.5. Quiz Developer (`education/quiz-developer/SKILL.md`) ⭐ Derived from Curriculum Developer
+#### 5.5. Essay Grader (`education/essay-grader/SKILL.md`)
+
+Evidence-based essay scoring against a supplied assignment and rubric.
+
+- Criterion-level points and score rationales
+- Overall score calculation using the rubric's rules
+- Concise evidence-based rationales in Markdown or JSON
+
+#### 5.6. Quiz Developer (`education/quiz-developer/SKILL.md`) ⭐ Derived from Curriculum Developer
 
 Quiz/exam development, question bank creation, and practice test assembly from source material.
 
@@ -314,7 +322,7 @@ Quiz/exam development, question bank creation, and practice test assembly from s
 - Single choice and multiple select item design
 - Answer keys and explanations
 
-#### 5.6. Educational Content Reviewer (`education/educational-content-reviewer/SKILL.md`)
+#### 5.7. Educational Content Reviewer (`education/educational-content-reviewer/SKILL.md`)
 
 Review of learning materials for clarity, accuracy, structure, and pedagogy.
 
@@ -322,7 +330,7 @@ Review of learning materials for clarity, accuracy, structure, and pedagogy.
 - Coverage and structure review
 - Revision prioritization
 
-#### 5.7. Course Localization Specialist (`education/course-localization-specialist/SKILL.md`) ⭐ Derived from Educational Content Reviewer
+#### 5.8. Course Localization Specialist (`education/course-localization-specialist/SKILL.md`) ⭐ Derived from Educational Content Reviewer
 
 Localization of courses and learning materials for language and regional context.
 
