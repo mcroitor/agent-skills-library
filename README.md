@@ -31,6 +31,7 @@ To use a pipeline, ask the agent to follow its linked instructions and supply th
 Skill tests are reusable prompt scenarios. Use them to manually check whether a skill follows its instructions across representative cases; these prompt files are evaluation scenarios, not automatically executable tests.
 
 - [Research Source Finder test scenarios](./_tests/documents/research-source-finder/) - cover direct comparative research, an interdisciplinary topic with structured metadata export, and a narrow topic where few or no directly relevant sources may exist.
+- [SQLite Database Developer test scenarios](./_tests/development/sqlite-db-developer/) - cover schema design, concurrency, backup, compatibility, and security.
 
 ## Install and Use Skills
 

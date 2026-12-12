@@ -161,6 +161,14 @@ Planning traceable developer tasks from requirements and architecture decisions.
 - Dependency ordering and parallel work
 - Readiness, blockers, and implementation handoffs
 
+#### 3.11. SQLite Database Developer (`development/sqlite-db-developer/SKILL.md`) ⭐ Derived from Database Developer
+
+Design, implementation, and maintenance of SQLite databases.
+
+- SQLite schema design, migrations, and query optimization
+- Connection configuration and concurrent access
+- File security and consistent backup and recovery
+
 ### 4. Documents
 
 #### 4.1. Technical Documentation Specialist (`documents/technical-documentation-specialist/SKILL.md`)

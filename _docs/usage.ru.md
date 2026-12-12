@@ -405,8 +405,9 @@ AI навыки
 Навыки разработки
 ├─→ Implementation Planner
 ├─→ Database Developer
-│   └─→ MariaDB Administrator ⭐ (на базе)
-│       └─→ Moodle Developer ⭐⭐ (на базе PHP Developer + MariaDB Administrator)
+│   ├─→ MariaDB Administrator ⭐ (на базе)
+│   │   └─→ Moodle Developer ⭐⭐ (на базе PHP Developer + MariaDB Administrator)
+│   └─→ SQLite Database Developer ⭐ (производный от)
 ├─→ PHP Developer
 │   └─→ Moodle Developer ⭐⭐ (на базе PHP Developer + MariaDB Administrator)
 └─→ C++ Developer
