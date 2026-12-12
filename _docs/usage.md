@@ -405,8 +405,9 @@ Design Skills
 Development Skills
 ├─→ Implementation Planner
 ├─→ Database Developer
-│   └─→ MariaDB Administrator ⭐ (Based on)
-│       └─→ Moodle Developer ⭐⭐ (Based on PHP Developer + MariaDB Administrator)
+│   ├─→ MariaDB Administrator ⭐ (Based on)
+│   │   └─→ Moodle Developer ⭐⭐ (Based on PHP Developer + MariaDB Administrator)
+│   └─→ SQLite Database Developer ⭐ (Derived from)
 ├─→ PHP Developer
 │   └─→ Moodle Developer ⭐⭐ (Based on PHP Developer + MariaDB Administrator)
 └─→ C++ Developer
