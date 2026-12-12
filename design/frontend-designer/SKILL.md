@@ -23,6 +23,8 @@ Prioritize in this order when trade-offs conflict:
 - Preparing foundation for Bootstrap, Tailwind, or Skeleton implementations
 
 ## Instructions
+For design-only work, specify components and their validation without modifying code. Perform mandatory validation when an implementation is available and in scope; otherwise report it as pending.
+
 1. **Understand design goals** - users, brand, and task flow
 2. **Sketch layout** - wireframes and information hierarchy
 3. **Define layout system** - grid, spacing scale, and breakpoints

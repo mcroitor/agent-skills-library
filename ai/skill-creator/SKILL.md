@@ -17,7 +17,7 @@ A skill for designing and writing agent skills that comply with the repository S
 - Preparing templates, examples, or references for a skill
 
 ## Instructions
-1. **Clarify the purpose** - establish what task the skill performs, who or what triggers it, expected inputs and outputs, the skill category (development, education, testing, or common), and what is out of scope; gather missing details as set out in Input Recovery Rules
+1. **Clarify the purpose** - establish what task the skill performs, who or what triggers it, expected inputs and outputs, the skill category (AI, common, design, development, documents, education, or testing), and what is out of scope; gather missing details as set out in Input Recovery Rules
 2. **Choose the name** - pick a short, descriptive name that satisfies the naming rules in Constraints and equals the folder name
 3. **Write the frontmatter** - write the required fields within the limits in Constraints; the description states what the skill does, when to use it, discovery keywords, and, when neighbors exist, what it does not cover; add `license`, `compatibility`, `metadata`, or `allowed-tools` only when there is a real need
 4. **Write the required body** - cover the mandatory body elements listed in Constraints with concrete scenarios and executable steps

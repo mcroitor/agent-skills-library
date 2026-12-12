@@ -72,15 +72,7 @@
 
 ### 3. Development
 
-#### 3.1. Архитектор программного обеспечения (`development/architect/SKILL.md`)
-
-Проектирование архитектуры систем, выбор паттернов, анализ требований.
-
-- Архитектурные паттерны (MVC, CQRS, Microservices)
-- Масштабируемость и производительность
-- Безопасность и отказоустойчивость
-
-#### 3.2. Разработчик PHP (`development/php-developer/SKILL.md`)
+#### 3.1. Разработчик PHP (`development/php-developer/SKILL.md`)
 
 Разработка на PHP, работа с фреймворками, базами данных.
 
@@ -89,7 +81,7 @@
 - PSR стандарты
 - Безопасность приложений
 
-#### 3.3. Разработчик C++ (`development/cpp-developer/SKILL.md`)
+#### 3.2. Разработчик C++ (`development/cpp-developer/SKILL.md`)
 
 Высокопроизводительная разработка, системное программирование.
 
@@ -98,7 +90,7 @@
 - STL и многопоточность
 - Оптимизация производительности
 
-#### 3.4. Web разработчик (`development/web-developer/SKILL.md`)
+#### 3.3. Web разработчик (`development/web-developer/SKILL.md`)
 
 Полнофункциональная разработка веб-приложений.
 
@@ -107,43 +99,7 @@
 - Containerization и Deployment
 - Облачные платформы (AWS, Azure, Google Cloud)
 
-#### 3.5. Frontend Designer (базовый) (`development/frontend-designer/SKILL.md`)
-
-Базовый навык проектирования интерфейсов, независимый от конкретного CSS-фреймворка.
-
-- Подход semantic HTML-first
-- Базовые принципы responsive дизайна
-- Приоритет accessibility
-- Design tokens и переиспользуемые паттерны
-
-#### 3.6. Bootstrap Designer (`development/bootstrap-designer/SKILL.md`) ⭐ производный от Frontend Designer
-
-Проектирование интерфейсов на Bootstrap для быстрого выпуска и переиспользуемых компонентов.
-
-- Bootstrap grid и композиция компонентов
-- Utility-классы для layout и spacing
-- Темизация с минимальными переопределениями
-- Адаптивность через стандартные breakpoints
-
-#### 3.7. Tailwind Designer (`development/tailwind-designer/SKILL.md`) ⭐ производный от Frontend Designer
-
-Проектирование интерфейсов на Tailwind CSS с utility-first подходом.
-
-- Композиция UI через utility-классы
-- Настройка tailwind config и токенов
-- Responsive и state-варианты
-- Масштабируемость в компонентных проектах
-
-#### 3.8. Skeleton Designer (`development/skeleton-designer/SKILL.md`) ⭐ производный от Frontend Designer
-
-Легковесное проектирование минималистичных интерфейсов на Skeleton CSS.
-
-- Минимальный размер CSS
-- 12-колоночная сетка и semantic HTML
-- Быстрое прототипирование без лишних зависимостей
-- Опциональный стартовый CSS-ассет для расширения темы
-
-#### 3.9. Разработчик баз данных (`development/database-developer/SKILL.md`)
+#### 3.4. Разработчик баз данных (`development/database-developer/SKILL.md`)
 
 Проектирование и оптимизация баз данных, SQL разработка.
 
@@ -152,7 +108,7 @@
 - Хранимые процедуры и триггеры
 - Реляционные и NoSQL БД
 
-#### 3.10. MariaDB Administrator (`development/mariadb-administrator/SKILL.md`) ⭐ на базе Database Developer
+#### 3.5. MariaDB Administrator (`development/mariadb-administrator/SKILL.md`) ⭐ на базе Database Developer
 
 Специализированный администратор баз данных MariaDB.
 
@@ -161,7 +117,7 @@
 - Backup и восстановление данных
 - Мониторинг производительности
 
-#### 3.11. Moodle Developer (`development/moodle-developer/SKILL.md`) ⭐⭐ на базе PHP Developer + MariaDB Administrator
+#### 3.6. Moodle Developer (`development/moodle-developer/SKILL.md`) ⭐⭐ на базе PHP Developer + MariaDB Administrator
 
 Разработка и кастомизация Moodle LMS.
 
@@ -170,7 +126,7 @@
 - Интеграция внешних систем
 - Оптимизация производительности Moodle
 
-#### 3.12. DevOps инженер (`development/devops-engineer/SKILL.md`) ⭐ на базе Web Developer
+#### 3.7. DevOps инженер (`development/devops-engineer/SKILL.md`) ⭐ на базе Web Developer
 
 Контейнеризация, оркестрация и автоматизация деплоя.
 
@@ -179,7 +135,7 @@
 - Мониторинг и логирование
 - Security и оптимизация инфраструктуры
 
-#### 3.13. Windows C++ Developer (`development/windows-cpp-developer/SKILL.md`) ⭐ производный от C++ Developer
+#### 3.8. Windows C++ Developer (`development/windows-cpp-developer/SKILL.md`) ⭐ производный от C++ Developer
 
 Продвинутая разработка на C++ под Windows с OOP-first архитектурой и нативной интеграцией с платформой.
 
@@ -188,7 +144,7 @@
 - Следование Google C++ Style Guide
 - Unit тестирование на Catch2
 
-#### 3.14. Linux C++ Developer (`development/linux-cpp-developer/SKILL.md`) ⭐ производный от C++ Developer
+#### 3.9. Linux C++ Developer (`development/linux-cpp-developer/SKILL.md`) ⭐ производный от C++ Developer
 
 Продвинутая разработка на C++ под Linux с OOP-first архитектурой и нативной интеграцией с платформой.
 
@@ -196,6 +152,14 @@
 - Высокий уровень программирования под Linux OS
 - Следование Google C++ Style Guide
 - Unit тестирование на Catch2
+
+#### 3.10. Планировщик реализации (`development/implementation-planner/SKILL.md`)
+
+Планирование задач разработчиков на основе требований и архитектурных решений с сохранением трассируемости.
+
+- Декомпозиция задач и критерии проверки
+- Порядок зависимостей и параллельная работа
+- Готовность, блокировки и передача задач в разработку
 
 ### 4. Documents
 
@@ -357,3 +321,74 @@
 - Integration и e2e тесты
 - CI/CD интеграция
 - Code coverage метрики
+
+#### 6.3. Ревьюер кода (`testing/code-reviewer/SKILL.md`)
+
+Проверка изменений, качества кода и соблюдения принятых соглашений с опорой на доказательства.
+
+- Корректность, сопровождаемость и риск регрессий
+- Правила стиля проекта и применимые лучшие практики
+- Приоритизированные замечания с конкретными подтверждениями
+
+#### 6.4. Ревьюер безопасности веб-приложений (`testing/web-security-reviewer/SKILL.md`)
+
+Проверка безопасности веб-приложений и границ доверия с опорой на доказательства.
+
+- Аутентификация, авторизация и управление сессиями
+- Защитные механизмы интерфейса, сервера, API и баз данных
+- Приоритизированные замечания, меры защиты и ограничения проверки
+
+### 7. Design
+
+#### 7.1. Архитектор программного обеспечения (`design/architect/SKILL.md`)
+
+Проектирование архитектуры систем, выбор паттернов, анализ требований.
+
+- Архитектурные паттерны (MVC, CQRS, Microservices)
+- Масштабируемость и производительность
+- Безопасность и отказоустойчивость
+
+#### 7.2. Frontend Designer (базовый) (`design/frontend-designer/SKILL.md`)
+
+Базовый навык проектирования интерфейсов, независимый от конкретного CSS-фреймворка.
+
+- Подход semantic HTML-first
+- Базовые принципы responsive дизайна
+- Приоритет accessibility
+- Design tokens и переиспользуемые паттерны
+
+#### 7.3. Bootstrap Designer (`design/bootstrap-designer/SKILL.md`) ⭐ производный от Frontend Designer
+
+Проектирование интерфейсов на Bootstrap для быстрого выпуска и переиспользуемых компонентов.
+
+- Bootstrap grid и композиция компонентов
+- Utility-классы для layout и spacing
+- Темизация с минимальными переопределениями
+- Адаптивность через стандартные breakpoints
+
+#### 7.4. Tailwind Designer (`design/tailwind-designer/SKILL.md`) ⭐ производный от Frontend Designer
+
+Проектирование интерфейсов на Tailwind CSS с utility-first подходом.
+
+- Композиция UI через utility-классы
+- Настройка tailwind config и токенов
+- Responsive и state-варианты
+- Масштабируемость в компонентных проектах
+
+#### 7.5. Skeleton Designer (`design/skeleton-designer/SKILL.md`) ⭐ производный от Frontend Designer
+
+Легковесное проектирование минималистичных интерфейсов на Skeleton CSS.
+
+- Минимальный размер CSS
+- 12-колоночная сетка и semantic HTML
+- Быстрое прототипирование без лишних зависимостей
+- Опциональный стартовый CSS-ассет для расширения темы
+
+#### 7.6. Аналитик требований (`design/requirements-analyst/SKILL.md`)
+
+Анализ потребностей заинтересованных сторон и подготовка проверяемых требований к программному обеспечению.
+
+- Границы системы, роли пользователей и сценарии работы
+- Функциональные и нефункциональные требования
+- Пользовательские истории, критерии приемки и трассируемость требований
+- Приоритизированный бэклог требований и нерешенные вопросы

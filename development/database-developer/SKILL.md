@@ -26,6 +26,8 @@ Prioritize in this order when trade-offs conflict:
 - Monitoring database health
 
 ## Instructions
+Apply only the steps relevant to the requested phase. For design-only work, describe the schema and migration approach without modifying code or data; implementation and monitoring require the appropriate scope and authorization.
+
 1. **Analyze requirements** - entities, data lifecycle, query patterns
 2. **Design schema** - tables, relations, constraints, indexes
 3. **Normalize appropriately** - 1NF/2NF/3NF/BCNF with practical trade-offs

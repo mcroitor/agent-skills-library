@@ -72,15 +72,7 @@ Audience-aware adaptation of technical and non-technical communication.
 
 ### 3. Development
 
-#### 3.1. Software Architect (`development/architect/SKILL.md`)
-
-System architecture design, pattern selection, and requirements analysis.
-
-- Architectural patterns (MVC, CQRS, Microservices)
-- Scalability and performance
-- Security and resilience
-
-#### 3.2. PHP Developer (`development/php-developer/SKILL.md`)
+#### 3.1. PHP Developer (`development/php-developer/SKILL.md`)
 
 PHP development, framework integration, and database operations.
 
@@ -89,7 +81,7 @@ PHP development, framework integration, and database operations.
 - PSR standards
 - Application security
 
-#### 3.3. C++ Developer (`development/cpp-developer/SKILL.md`)
+#### 3.2. C++ Developer (`development/cpp-developer/SKILL.md`)
 
 High-performance development and systems programming.
 
@@ -98,7 +90,7 @@ High-performance development and systems programming.
 - STL and multithreading
 - Performance optimization
 
-#### 3.4. Web Developer (`development/web-developer/SKILL.md`)
+#### 3.3. Web Developer (`development/web-developer/SKILL.md`)
 
 Full-stack web application development.
 
@@ -107,43 +99,7 @@ Full-stack web application development.
 - Containerization and Deployment
 - Cloud platforms (AWS, Azure, Google Cloud)
 
-#### 3.5. Frontend Designer (Base) (`development/frontend-designer/SKILL.md`)
-
-Base frontend interface design skill for framework-agnostic UI architecture.
-
-- Semantic HTML-first approach
-- Responsive design foundations
-- Accessibility-first decisions
-- Design tokens and reusable patterns
-
-#### 3.6. Bootstrap Designer (`development/bootstrap-designer/SKILL.md`) ⭐ Derived from Frontend Designer
-
-Bootstrap-focused interface design for fast delivery with reusable components.
-
-- Bootstrap grid and component composition
-- Utility-class based spacing and layout
-- Theme customization with minimal overrides
-- Responsive UI with standard breakpoints
-
-#### 3.7. Tailwind Designer (`development/tailwind-designer/SKILL.md`) ⭐ Derived from Frontend Designer
-
-Tailwind-focused interface design with utility-first workflows.
-
-- Utility-driven component composition
-- Tailwind config and token mapping
-- Responsive and state variant patterns
-- Clean scaling for component-based projects
-
-#### 3.8. Skeleton Designer (`development/skeleton-designer/SKILL.md`) ⭐ Derived from Frontend Designer
-
-Lightweight minimalist interface design using Skeleton CSS.
-
-- Tiny CSS footprint
-- 12-column layout with semantic HTML
-- Fast prototyping with minimal dependencies
-- Optional starter asset for theme extension
-
-#### 3.9. Database Developer (`development/database-developer/SKILL.md`)
+#### 3.4. Database Developer (`development/database-developer/SKILL.md`)
 
 Database design and optimization, SQL development.
 
@@ -152,7 +108,7 @@ Database design and optimization, SQL development.
 - Stored procedures and triggers
 - Relational and NoSQL databases
 
-#### 3.10. MariaDB Administrator (`development/mariadb-administrator/SKILL.md`) ⭐ Based on Database Developer
+#### 3.5. MariaDB Administrator (`development/mariadb-administrator/SKILL.md`) ⭐ Based on Database Developer
 
 Specialized MariaDB database administrator.
 
@@ -161,7 +117,7 @@ Specialized MariaDB database administrator.
 - Data backup and recovery
 - Performance monitoring
 
-#### 3.11. Moodle Developer (`development/moodle-developer/SKILL.md`) ⭐⭐ Based on PHP Developer + MariaDB Administrator
+#### 3.6. Moodle Developer (`development/moodle-developer/SKILL.md`) ⭐⭐ Based on PHP Developer + MariaDB Administrator
 
 Moodle LMS development and customization.
 
@@ -170,7 +126,7 @@ Moodle LMS development and customization.
 - External system integration
 - Moodle performance optimization
 
-#### 3.12. DevOps Engineer (`development/devops-engineer/SKILL.md`) ⭐ Based on Web Developer
+#### 3.7. DevOps Engineer (`development/devops-engineer/SKILL.md`) ⭐ Based on Web Developer
 
 Containerization, orchestration, and deployment automation.
 
@@ -179,7 +135,7 @@ Containerization, orchestration, and deployment automation.
 - Monitoring and logging
 - Security and infrastructure optimization
 
-#### 3.13. Windows C++ Developer (`development/windows-cpp-developer/SKILL.md`) ⭐ Derived from C++ Developer
+#### 3.8. Windows C++ Developer (`development/windows-cpp-developer/SKILL.md`) ⭐ Derived from C++ Developer
 
 Advanced C++ development for Windows with OOP-first architecture and platform-native engineering.
 
@@ -188,7 +144,7 @@ Advanced C++ development for Windows with OOP-first architecture and platform-na
 - Google C++ Style Guide compliance
 - Unit testing with Catch2
 
-#### 3.14. Linux C++ Developer (`development/linux-cpp-developer/SKILL.md`) ⭐ Derived from C++ Developer
+#### 3.9. Linux C++ Developer (`development/linux-cpp-developer/SKILL.md`) ⭐ Derived from C++ Developer
 
 Advanced C++ development for Linux with OOP-first architecture and platform-native engineering.
 
@@ -196,6 +152,14 @@ Advanced C++ development for Linux with OOP-first architecture and platform-nati
 - High-level programming for Linux OS
 - Google C++ Style Guide compliance
 - Unit testing with Catch2
+
+#### 3.10. Implementation Planner (`development/implementation-planner/SKILL.md`)
+
+Planning traceable developer tasks from requirements and architecture decisions.
+
+- Task decomposition and verification criteria
+- Dependency ordering and parallel work
+- Readiness, blockers, and implementation handoffs
 
 ### 4. Documents
 
@@ -357,3 +321,74 @@ Test automation and unit, integration, and e2e test development.
 - Integration and e2e tests
 - CI/CD integration
 - Code coverage metrics
+
+#### 6.3. Code Reviewer (`testing/code-reviewer/SKILL.md`)
+
+Evidence-based review of software changes, code quality, and programming conventions.
+
+- Correctness, maintainability, and regression risks
+- Project style rules and applicable best practices
+- Prioritized findings with concrete evidence
+
+#### 6.4. Web Security Reviewer (`testing/web-security-reviewer/SKILL.md`)
+
+Evidence-based security review of web applications and their trust boundaries.
+
+- Authentication, authorization, and session handling
+- Browser, backend, API, and database security controls
+- Prioritized findings, mitigations, and coverage limitations
+
+### 7. Design
+
+#### 7.1. Software Architect (`design/architect/SKILL.md`)
+
+System architecture design, pattern selection, and requirements analysis.
+
+- Architectural patterns (MVC, CQRS, Microservices)
+- Scalability and performance
+- Security and resilience
+
+#### 7.2. Frontend Designer (Base) (`design/frontend-designer/SKILL.md`)
+
+Base frontend interface design skill for framework-agnostic UI architecture.
+
+- Semantic HTML-first approach
+- Responsive design foundations
+- Accessibility-first decisions
+- Design tokens and reusable patterns
+
+#### 7.3. Bootstrap Designer (`design/bootstrap-designer/SKILL.md`) ⭐ Derived from Frontend Designer
+
+Bootstrap-focused interface design for fast delivery with reusable components.
+
+- Bootstrap grid and component composition
+- Utility-class based spacing and layout
+- Theme customization with minimal overrides
+- Responsive UI with standard breakpoints
+
+#### 7.4. Tailwind Designer (`design/tailwind-designer/SKILL.md`) ⭐ Derived from Frontend Designer
+
+Tailwind-focused interface design with utility-first workflows.
+
+- Utility-driven component composition
+- Tailwind config and token mapping
+- Responsive and state variant patterns
+- Clean scaling for component-based projects
+
+#### 7.5. Skeleton Designer (`design/skeleton-designer/SKILL.md`) ⭐ Derived from Frontend Designer
+
+Lightweight minimalist interface design using Skeleton CSS.
+
+- Tiny CSS footprint
+- 12-column layout with semantic HTML
+- Fast prototyping with minimal dependencies
+- Optional starter asset for theme extension
+
+#### 7.6. Requirements Analyst (`design/requirements-analyst/SKILL.md`)
+
+Stakeholder needs analysis and specification of testable software requirements.
+
+- Scope, user roles, and workflows
+- Functional and non-functional requirements
+- User stories, acceptance criteria, and requirements traceability
+- Prioritized requirements backlog and unresolved decisions

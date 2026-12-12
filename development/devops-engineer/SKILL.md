@@ -24,10 +24,12 @@ Prioritize in this order when trade-offs conflict:
 - Hardening infrastructure and secret handling
 
 ## Instructions
+Apply only the steps relevant to the requested phase and authorized scope. Planning infrastructure does not authorize implementation, registry pushes, or deployment.
+
 1. **Containerize app** - write an efficient Dockerfile
 2. **Define Compose stack** - services, networks, volumes, env files
-3. **Create GitHub workflows** - lint, test, build, deploy
-4. **Design CI/CD pipeline** - image build, registry push, rollout
+3. **Create CI workflows** - configure requested lint, test, and build stages on the project's CI platform; add deployment only when in scope and authorized
+4. **Design CI/CD pipeline** - plan image build, registry push, and rollout only where applicable to the agreed scope
 5. **Optimize images** - multi-stage builds and cache strategy
 6. **Add observability** - metrics, logs, traces, alerting
 7. **Secure delivery** - secret management and image scanning

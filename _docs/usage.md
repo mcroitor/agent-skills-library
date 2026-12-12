@@ -392,22 +392,26 @@ AI Skills
     ├─→ AI Product Manager ⭐ (Derived from)
     └─→ AI Prompt Engineer ⭐ (Derived from)
 
-Development Skills
+Design Skills
+├─→ Requirements Analyst
 ├─→ Architect
-│   └─→ Web Developer
-│       └─→ DevOps Engineer ⭐ (Based on)
+│   └─→ Web Developer (development)
+│       └─→ DevOps Engineer ⭐ (development, Based on)
+└─→ Frontend Designer
+    ├─→ Bootstrap Designer ⭐ (Derived from)
+    ├─→ Tailwind Designer ⭐ (Derived from)
+    └─→ Skeleton Designer ⭐ (Derived from)
+
+Development Skills
+├─→ Implementation Planner
 ├─→ Database Developer
 │   └─→ MariaDB Administrator ⭐ (Based on)
 │       └─→ Moodle Developer ⭐⭐ (Based on PHP Developer + MariaDB Administrator)
 ├─→ PHP Developer
 │   └─→ Moodle Developer ⭐⭐ (Based on PHP Developer + MariaDB Administrator)
-├─→ C++ Developer
-│   ├─→ Windows C++ Developer ⭐ (Derived from)
-│   └─→ Linux C++ Developer ⭐ (Derived from)
-└─→ Frontend Designer
-    ├─→ Bootstrap Designer ⭐ (Derived from)
-    ├─→ Tailwind Designer ⭐ (Derived from)
-    └─→ Skeleton Designer ⭐ (Derived from)
+└─→ C++ Developer
+    ├─→ Windows C++ Developer ⭐ (Derived from)
+    └─→ Linux C++ Developer ⭐ (Derived from)
 
 Document Skills
 ├─→ Technical Documentation Specialist
@@ -425,6 +429,8 @@ Education Skills
     └─→ Course Localization Specialist ⭐ (Derived from)
 
 Testing Skills
+├─→ Code Reviewer
+├─→ Web Security Reviewer
 ├─→ Test Scenario Writer
 └─→ Test Writer
 ```
