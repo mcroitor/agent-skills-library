@@ -42,6 +42,6 @@ description: [What the skill does and when to use it. Include keywords for disco
 
 <!--
 Optional frontmatter fields: license, compatibility (max 500 chars), metadata (author, version), allowed-tools (experimental).
-Optional sections: Technologies and Standards, Examples, Recommendations, Deliverables / Artifacts, custom sections.
+Optional sections: Technologies and Standards, Capabilities, Examples, Recommendations, Deliverables / Artifacts, custom sections.
 Delete sections that have nothing to say, and delete this comment.
 -->

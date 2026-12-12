@@ -73,6 +73,9 @@ metadata:
 - [Technology 1]
 - [Technology N]
 
+### Capabilities
+- [Supported operation, input, or output]
+
 ### Best Practices
 - [Best practice 1]
 - [Best practice N]
@@ -145,6 +148,7 @@ Use this matrix as a fast validation checklist when reviewing or creating a skil
 | `## Output Contract` | recommended | Strongly preferred when output structure matters |
 | `## Input Recovery Rules` | recommended | Strongly preferred when inputs may be incomplete or ambiguous |
 | `## Priority Rules` | recommended | Strongly preferred when requirement conflicts are likely |
+| `## Capabilities` | optional | Explicit supported operations, inputs, outputs, and relevant limitations |
 | `## Examples` | optional | Add when examples materially improve clarity |
 | `## Recommendations` | optional | Use for lower-priority guidance |
 | `## Deliverables` / `## Artifacts` | optional | Use when the skill produces tangible outputs |
@@ -204,6 +208,12 @@ Numbered step-by-step workflow for executing the skill.
 ---
 
 ### Optional Sections
+
+#### `## Capabilities`
+
+- **Status**: Optional repository convention, not a standard-required section
+- **Purpose**: Describe supported operations, inputs, outputs, and relevant limitations when this helps consumers assess fit without repeating other sections
+- **Note**: A declaration is not proof of runtime availability or actual performance; omitted capabilities are not automatically unsupported
 
 #### `## Tools and Methods` / `## Tools and Practices`
 
