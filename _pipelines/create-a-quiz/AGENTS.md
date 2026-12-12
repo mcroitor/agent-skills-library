@@ -32,7 +32,7 @@ No alternative skills are defined. If a required skill is confirmed unavailable 
 
 The independent review passes only when all of the following are satisfied:
 
-- The question set has the requested types and exact counts, each question maps to an approved competency and is supported by the materials, and every approved competency is assessed except for gaps explicitly approved by the user.
+- The question set conforms to the approved question specification, including requested types, exact counts, option counts, language, and specified difficulty constraints; each question maps to an approved competency and is supported by the materials, and every approved competency is assessed except for gaps explicitly approved by the user.
 - Questions are clear, appropriate for the intended learners, and free of material factual errors or ambiguity. Check for semantic duplicates and questions that disclose answers to other questions; reassessing a concept is acceptable when it serves a distinct educational objective.
 - For questions with answer options, distractors are plausible and option length does not unintentionally identify the correct answer. Check individual questions and the set as a whole for a systematic tendency for correct options to be the longest or shortest. Answer-position shuffling is outside this pipeline and may be handled by the LMS.
 - Applicable answer keys and rationales are correct and consistent with the questions.
