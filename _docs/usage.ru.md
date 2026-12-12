@@ -392,22 +392,26 @@ AI навыки
     ├─→ AI Product Manager ⭐ (производный от)
     └─→ AI Prompt Engineer ⭐ (производный от)
 
-Навыки разработки
+Навыки проектирования
+├─→ Requirements Analyst
 ├─→ Architect
-│   └─→ Web Developer
-│       └─→ DevOps Engineer ⭐ (на базе)
+│   └─→ Web Developer (development)
+│       └─→ DevOps Engineer ⭐ (development, на базе)
+└─→ Frontend Designer
+    ├─→ Bootstrap Designer ⭐ (производный от)
+    ├─→ Tailwind Designer ⭐ (производный от)
+    └─→ Skeleton Designer ⭐ (производный от)
+
+Навыки разработки
+├─→ Implementation Planner
 ├─→ Database Developer
 │   └─→ MariaDB Administrator ⭐ (на базе)
 │       └─→ Moodle Developer ⭐⭐ (на базе PHP Developer + MariaDB Administrator)
 ├─→ PHP Developer
 │   └─→ Moodle Developer ⭐⭐ (на базе PHP Developer + MariaDB Administrator)
-├─→ C++ Developer
-│   ├─→ Windows C++ Developer ⭐ (производный от)
-│   └─→ Linux C++ Developer ⭐ (производный от)
-└─→ Frontend Designer
-    ├─→ Bootstrap Designer ⭐ (производный от)
-    ├─→ Tailwind Designer ⭐ (производный от)
-    └─→ Skeleton Designer ⭐ (производный от)
+└─→ C++ Developer
+    ├─→ Windows C++ Developer ⭐ (производный от)
+    └─→ Linux C++ Developer ⭐ (производный от)
 
 Навыки работы с документами
 ├─→ Technical Documentation Specialist
@@ -425,6 +429,8 @@ AI навыки
     └─→ Course Localization Specialist ⭐ (производный от)
 
 Навыки тестирования
+├─→ Code Reviewer
+├─→ Web Security Reviewer
 ├─→ Test Scenario Writer
 └─→ Test Writer
 ```

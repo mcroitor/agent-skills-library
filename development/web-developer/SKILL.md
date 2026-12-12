@@ -24,14 +24,16 @@ Prioritize in this order when trade-offs conflict:
 - Shipping and operating cloud-native services
 
 ## Instructions
+Apply only the steps relevant to the requested phase and authorized scope; preserve the constraints below even when the work covers only part of the lifecycle.
+
 1. **Gather requirements** - features, non-functional goals, and constraints
 2. **Design architecture** - select framework and data strategy
 3. **Build backend** - API endpoints, business logic, and persistence
 4. **Build frontend** - responsive UI and state management
 5. **Integrate systems** - auth, API contracts, observability
 6. **Test thoroughly** - unit, integration, and e2e
-7. **Deploy safely** - staging, production rollout, rollback plan
-8. **Monitor continuously** - logs, metrics, traces, alerts
+7. **Deploy safely** - when deployment is in scope and explicitly authorized, plan and execute the relevant staging or production rollout with a rollback plan
+8. **Monitor continuously** - when operations are in scope and authorized, use logs, metrics, traces, and alerts
 
 ## Input Recovery Rules
 - Assume standard full-stack patterns when specific stack is not specified

@@ -10,6 +10,7 @@ Collection of skills for AI agents.
 - [documents](./documents/) - skills for creating and managing documentation (OCR, translation, structuring, technical docs, etc.)
 - [education](./education/) - skills for learning, education content creation and evaluation
 - [testing](./testing/) - skills for testing and QA
+- [design](./design/) - skills for information system architecture and interface design
 
 ## Skill Catalog
 
@@ -21,6 +22,7 @@ Pipelines describe multi-stage workflows that coordinate skills, define stage ha
 
 - [Scientific Article Preparation](./_pipelines/write-an-article/AGENTS.md) - defines the workflow from research framing and source discovery through analysis, article preparation, and independent review, including revision and completion criteria.
 - [Quiz Creation](./_pipelines/create-a-quiz/AGENTS.md)
+- [Web Application Development (draft)](./_pipelines/develop-web-app/AGENTS.md)
 
 To use a pipeline, ask the agent to follow its linked instructions and supply the required inputs. Skills must be available to the relevant executor; a repository copy alone is not sufficient. See the [pipeline specification](./agents.spec.md) for dependency handling and execution rules.
 

@@ -25,6 +25,8 @@ Prioritize in this order when trade-offs conflict:
 - Managing users, permissions, and hardening
 
 ## Instructions
+For design-only work, describe the configuration, backup, recovery, and validation approach without changing systems or data, and report unperformed validation as pending. Implement and validate operations only when they are in scope and authorized.
+
 1. **Configure server** - tune `my.cnf` for workload and hardware
 2. **Tune InnoDB** - buffer pool, logs, and thread settings
 3. **Analyze slow queries** - enable and review slow query log
