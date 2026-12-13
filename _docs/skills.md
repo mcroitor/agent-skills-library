@@ -347,7 +347,14 @@ Evidence-based review of software changes, code quality, and programming convent
 - Project style rules and applicable best practices
 - Prioritized findings with concrete evidence
 
-#### 6.4. Web Security Reviewer (`testing/web-security-reviewer/SKILL.md`)
+#### 6.4. C++ Code Reviewer (`testing/cpp-code-reviewer/SKILL.md`) ⭐ Specialized review skill
+
+Evidence-based C++ review for correctness and C++-specific memory, lifetime, and concurrency risks.
+
+- Lifetime, ownership, undefined behavior, and resource management
+- Concurrency, exception safety, templates, ABI, and portability
+- Compiler, analyzer, sanitizer, build, and test evidence
+#### 6.5. Web Security Reviewer (`testing/web-security-reviewer/SKILL.md`)
 
 Evidence-based security review of web applications and their trust boundaries.
 

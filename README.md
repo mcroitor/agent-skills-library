@@ -22,6 +22,8 @@ Pipelines describe multi-stage workflows that coordinate skills, define stage ha
 
 - [Scientific Article Preparation](./_pipelines/write-an-article/AGENTS.md) - defines the workflow from research framing and source discovery through analysis, article preparation, and independent review, including revision and completion criteria.
 - [Quiz Creation](./_pipelines/create-a-quiz/AGENTS.md)
+- [C++ Desktop Application Development](./_pipelines/develop-cpp-desktop/AGENTS.md)
+- [C++ Library Development](./_pipelines/develop-cpp-library/AGENTS.md)
 - [Web Application Development (draft)](./_pipelines/develop-web-app/AGENTS.md)
 
 To use a pipeline, ask the agent to follow its linked instructions and supply the required inputs. Skills must be available to the relevant executor; a repository copy alone is not sufficient. See the [pipeline specification](./agents.spec.md) for dependency handling and execution rules.

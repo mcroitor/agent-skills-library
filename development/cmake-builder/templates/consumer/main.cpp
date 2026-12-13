@@ -1,3 +1,6 @@
+#include <example/example.hpp>
+
 int main() {
-  return 0;
+  const auto result = example::answer();
+  return result == 42 ? 0 : 1;
 }

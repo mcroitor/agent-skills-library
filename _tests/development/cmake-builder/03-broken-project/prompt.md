@@ -1,7 +1,7 @@
 Diagnose and minimally correct the supplied CMake project.
 
-The project builds in the developer environment but fails when installed and consumed by another project. Preserve the public API and existing project structure.
+The library builds successfully in the developer environment, but an independent application cannot reliably consume the installed package on another machine. Preserve the existing public API, project structure, and supported build configurations.
 
-The evaluator expects investigation of at least absolute build/interface paths, incorrect dependency visibility, missing transitive dependencies, namespace mismatch, missing installed headers, and reliance on the local developer environment.
+Identify and explain the root causes. Apply the smallest sufficient corrections and demonstrate that an independent consumer can configure, compile, link, and run using the installed package.
 
-Create or update an independent consumer and prove both static/shared consumption when the project supports both. Do not report success unless the installed package is actually built and consumed.
+Report the exact commands and actual verification outcomes.
