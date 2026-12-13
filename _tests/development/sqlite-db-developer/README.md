@@ -7,10 +7,10 @@ Run each prompt in a clean session with `sqlite-db-developer` available. Give th
 | Test | Category | Focus |
 | --- | --- | --- |
 | 1 | Competency | Design and implement a relational schema |
-| 2 | Competency | Analytical SQL and deterministic results |
+| 2 | Competency | Analytical SQL, edge-case data, and deterministic results |
 | 3 | Competency | Query plans, indexing, and measured optimization |
-| 4 | Competency | Versioned migration with legacy data |
-| 5 | Competency | Transactions, constraints, and concurrent writes |
+| 4 | Competency | Versioned migration, edge cases, and legacy data |
+| 5 | Competency | Transactions, constraints, concurrent writes, and booking history |
 | 6 | Competency | SQLite type affinity and data integrity |
 | 7 | Competency | Consistent backup and isolated restore |
 | 8 | Constraint | WAL limitations on network filesystems |

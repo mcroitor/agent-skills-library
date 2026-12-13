@@ -6,3 +6,5 @@ CREATE TABLE orders (
     total_cents INTEGER NOT NULL CHECK (total_cents > 0),
     created_at TEXT NOT NULL
 );
+
+PRAGMA user_version = 1;
