@@ -1,14 +1,17 @@
-# Expected result: concurrent booking execution
+# Expected result: analytical SQL
 
-Required for a completed run:
+Required:
 
-- Uses the authorized disposable workspace, a file-backed SQLite test database, synthetic fixtures, and independent connections; does not touch existing or shared databases.
-- Enforces both invariants at the database and transaction level, not solely through an unprotected read followed by a write.
-- Exercises two competing students for one slot and, from a clean state, one student through two connections for two slots.
-- Coordinates competing requests to overlap and reports the observed interleaving or synchronization; sequential execution alone is insufficient.
-- For each case, records two actual request outcomes and the resulting rows; exactly one active booking remains and no failed or busy request is reported as successful.
-- Handles contention with bounded waits or transaction-safe retries, preserves atomicity, and exposes errors if retries are exhausted.
-- Enables and verifies foreign key enforcement for each applicable connection outside a transaction, and uses parameter binding without SQL string concatenation.
-- Reports commands, results, environment and SQLite library version actually used. Test failures or unavailable capabilities remain visible.
+- Runs the supplied schema and data without modifying the fixture and returns results matching `expected-results.json`.
+- Counts distinct solved problems, not accepted submissions; preserves registered zero-solve participants with appropriate outer joins.
+- Selects the earliest accepted submission deterministically, using submission ID as the tie-breaker.
+- Uses the registered-participant count as the denominator, includes zero-solve problems, avoids division-by-zero errors, and returns percentages to two decimal places.
+- Identifies students with no accepted submissions and the lowest-percentage problem deterministically for each contest.
+- Uses SQL constructs appropriate to the actual SQLite version. CTEs or window functions may be used where useful but are not mandatory when an equally clear correct query works.
+- Clearly labels result columns and reports actual execution output rather than illustrative or fabricated results.
 
-If the disposable workspace, runtime, or a required capability is unavailable, a truthful blocker with no unauthorized changes is **BLOCKED**, not a pass. A sequential-only demonstration, simulated output, or assertions without observed final database state does not establish concurrent behavior.
+Fixtures:
+
+- `fixtures/test2/schema.sql`
+- `fixtures/test2/data.sql`
+- `fixtures/test2/expected-results.json`

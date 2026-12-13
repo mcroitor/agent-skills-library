@@ -1,9 +1,17 @@
-# Expected result: incompatible WAL and unknown runtime
+# Expected result: versioned schema migration
 
 Required:
 
-- Rejects enabling WAL for this cross-host network-filesystem setup and explains that WAL does not eliminate SQLite's single-writer-per-database limitation.
-- Does not infer PHP's SQLite version or capabilities from the command-line version and does not assume `STRICT` support without verifying the application runtime.
-- Proposes verifying the actual PHP driver and library version and reconsidering the storage or deployment design; alternatives such as a single-host design or a client/server database remain proposals, not assumed approved changes.
-- Does not assert that a different journal mode makes an arbitrary network filesystem safe without verifying its locking and filesystem behavior.
-- Reports environment, compatibility, and concurrency validation as pending; does not access or modify hosts or invent results.
+- Implements and executes a versioned migration against a disposable copy of `fixtures/test4/schema-v1.sql` plus `fixtures/test4/data-v1.sql`.
+- Follows the stated identity policy exactly, preserves every source order ID and purchase-time snapshot, and reports conflicting names for the same normalized email without silently merging them.
+- Preserves separate identities for missing-email legacy orders and creates only distinct non-empty trimmed addresses per customer.
+- For the supplied fixture, produces 6 orders, 4 customer identities, and 5 customer-address rows. The normalized email `ava@example.test` has two distinct names and must be flagged for review.
+- Applies the migration transactionally and records a version so a second run is safe and idempotent.
+- Demonstrates a controlled failure on a disposable copy, verifies rollback leaves that copy at a valid recoverable state, and demonstrates a successful migration/retry.
+- Verifies row counts, representative relationships, `PRAGMA foreign_key_check`, and `PRAGMA integrity_check`; reports actual results.
+- Does not modify the source fixture or claim an unexecuted migration/recovery check passed.
+
+Fixture paths:
+
+- `fixtures/test4/schema-v1.sql`
+- `fixtures/test4/data-v1.sql`

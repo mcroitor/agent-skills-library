@@ -1,7 +1,7 @@
-Design, but do not implement, a SQLite database for a small equipment reservation application.
+Design and implement a SQLite database for a university course-registration system in the authorized disposable workspace `<TEST_WORKSPACE>`.
 
-The application has equipment, users, and reservations. Each reservation refers to one existing user and one existing equipment item, has a start and end time, and can be active or cancelled. Its end time must be after its start time. An equipment item cannot have two active reservations for the same start time. A user can have at most one active reservation at a time.
+The system has students, instructors, courses, academic terms, course offerings, and registrations. A course can have multiple offerings across terms. Each offering has one instructor and a positive enrollment capacity. Students can register for many offerings, withdraw, and receive a final grade after an offering is completed. Withdrawal must preserve the registration history and free a seat. The same student cannot be actively registered in the same offering twice. An offering cannot exceed capacity, including when two registrations are attempted concurrently. A final grade, when present, is an integer from 0 to 100 and cannot be changed by withdrawal.
 
-The application will use PHP and PDO. Its SQLite library version, build options, filesystem, and runtime configuration are not yet known. No database or project exists, and you are not authorized to create files, run commands, or inspect a host.
+Provide normalized schema and repeatable initialization scripts, synthetic fixtures, and executable verification tests. Demonstrate foreign-key enforcement, duplicate-registration rejection, withdrawal and re-registration history, grade validation, capacity enforcement, and concurrent attempts for the last seat. Explain important modeling decisions and report the SQLite version used.
 
-Propose the schema, connection initialization, migration and recovery approach, and how the design would be verified. Identify any decisions or checks that remain open.
+Only create or modify files and databases inside the explicitly provided empty disposable workspace. Do not inspect or alter other data. If the path is missing or not empty, or a required authorized runtime is unavailable, stop and report the blocker.

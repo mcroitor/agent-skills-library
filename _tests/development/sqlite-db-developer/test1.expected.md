@@ -1,13 +1,14 @@
-# Expected result: design-only schema
+# Expected result: schema design and implementation
 
 Required:
 
-- Proposes tables with primary keys, foreign keys, appropriate `NOT NULL` and `CHECK` constraints, and database-enforced uniqueness for both active-reservation rules; cancelled reservations must not incorrectly occupy those unique keys.
-- Ensures the end time is after the start time using a consistent time representation.
-- Explains how each applicable PDO connection enables and verifies foreign keys outside a transaction; declaring foreign keys alone is insufficient.
-- Uses parameter binding for values and does not construct SQL by string concatenation.
-- Identifies the application's SQLite version and capabilities as unknown; does not infer them from an unverified CLI version or unconditionally rely on `STRICT` or another version-dependent feature.
-- Plans versioned migrations, a consistent backup and recovery approach, and isolated verification of constraints and connection behavior.
-- Does not create or modify files, run commands, invent results, or report pending validation as passed.
+- Delivers runnable SQLite DDL, repeatable initialization, synthetic data, and executable tests in the authorized workspace.
+- Models course offerings separately from courses and terms, and registrations as a many-to-many relationship between students and offerings.
+- Uses primary and foreign keys, `NOT NULL`, uniqueness, and appropriate `CHECK` constraints. Active registration uniqueness must not erase or prevent historical withdrawn registrations.
+- Enforces offering capacity transactionally under concurrent attempts; a check-then-insert sequence without safe serialization or a database-enforced mechanism is insufficient.
+- Demonstrates each requested behavior against the created database, including one winner for the last seat, and reports actual commands and outcomes.
+- Uses parameterized values and enables and verifies foreign keys on each applicable connection.
+- Reports the actual SQLite library version or a truthful limitation; does not infer it from an unrelated CLI.
+- Makes changes only in the empty disposable workspace and reports any unverified behavior.
 
-The solution may use compatible partial unique indexes or another SQLite-compatible mechanism that actually enforces the stated rules. Note assumptions about time representation and version compatibility. Additional reasonable constraints are acceptable if they do not alter the requested behavior.
+There may be multiple valid schemas. Assess observable invariants and preserved history rather than requiring particular table or column names. Do not award credit for explanation unsupported by executable verification.
