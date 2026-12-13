@@ -169,6 +169,15 @@
 - Настройка подключений и конкурентный доступ
 - Защита файлов, согласованное резервное копирование и восстановление
 
+#### 3.12. CMake Builder (`development/cmake-builder/SKILL.md`)
+
+Современная модульная система сборки CMake, управление зависимостями, установка и экспорт библиотек.
+
+- Target-based `CMakeLists.txt` и `CMakePresets.json`
+- Управление зависимостями (`find_package`, `FetchContent`, `vcpkg`, `Conan`)
+- Переносимая установка библиотек и экспорт `Config.cmake`
+- Интеграция с `CTest` и `CPack`
+
 ### 4. Documents
 
 #### 4.1. Специалист по технической документации (`documents/technical-documentation-specialist/SKILL.md`)

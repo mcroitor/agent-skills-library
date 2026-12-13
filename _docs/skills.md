@@ -169,6 +169,15 @@ Design, implementation, and maintenance of SQLite databases.
 - Connection configuration and concurrent access
 - File security and consistent backup and recovery
 
+#### 3.12. CMake Builder (`development/cmake-builder/SKILL.md`)
+
+Modern target-based CMake build systems, dependencies, installation, and library export.
+
+- Target-based `CMakeLists.txt` and `CMakePresets.json`
+- Dependency management (`find_package`, `FetchContent`, `vcpkg`, `Conan`)
+- Relocatable library installation and `Config.cmake` export
+- `CTest` and `CPack` integration
+
 ### 4. Documents
 
 #### 4.1. Technical Documentation Specialist (`documents/technical-documentation-specialist/SKILL.md`)

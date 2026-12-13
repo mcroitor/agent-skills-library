@@ -32,6 +32,7 @@ Skill tests are reusable prompt scenarios. Use them to manually check whether a 
 
 - [Research Source Finder test scenarios](./_tests/documents/research-source-finder/) - cover direct comparative research, an interdisciplinary topic with structured metadata export, and a narrow topic where few or no directly relevant sources may exist.
 - [SQLite Database Developer test scenarios](./_tests/development/sqlite-db-developer/) - cover schema design, concurrency, backup, compatibility, and security.
+- [CMake Builder test scenarios](./_tests/development/cmake-builder/) - cover target graphs, exportability, relocation, dependency propagation, and subproject integration.
 
 ## Install and Use Skills
 
