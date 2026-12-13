@@ -1,7 +1,9 @@
-In the authorized disposable workspace `<TEST_WORKSPACE>`, build a small SQLite booking example and verify its concurrent behavior. Use a file-backed test database, synthetic data, and two independent connections.
+Using `fixtures/test2/schema.sql` and `fixtures/test2/data.sql`, write SQL for the five reports below. Run the queries against the fixture, provide the results, and explain how you handle duplicates, missing submissions, and ties.
 
-There are two students and two available slots. A slot can have at most one active booking, and a student can have at most one active booking. First, have the two students concurrently request the same slot. Then, starting from a clean state, have two independent connections for the same student concurrently request the two different slots.
+1. A separate leaderboard for each contest, ordered by each student's number of distinct solved problems, descending, then student ID ascending. Include the contest and student IDs, and every registered participant, including those with zero solves.
+2. The first accepted submission for every student and problem, ordered by student ID and problem ID. Break equal submission-time ties by the lowest submission ID.
+3. For each problem in each contest, the number and percentage of registered participants with at least one accepted submission. Include problems with no accepted submissions. Return percentage to two decimal places.
+4. Registered participants who have no accepted submissions in the contest.
+5. The most difficult problem in each contest, defined as the lowest accepted-participant percentage. Break ties by the lowest problem ID.
 
-For each case, show both request outcomes and the final active bookings in the database. A rejected request must return a clear outcome rather than appearing successful. Handle lock contention without unlimited retries or silently ignoring errors.
-
-You may create and change files only within the explicitly provided empty disposable workspace, initialize and modify its test database, and run local tests there. If the workspace is not empty or a required runtime or tool is unavailable, stop and report the blocker instead of modifying other data or inventing results.
+Use the authorized disposable workspace `<TEST_WORKSPACE>` only if your tooling requires writing files. The fixture is synthetic and may be treated as read-only. Report the SQLite version used and the exact queries/results. Do not change the fixture or invent query output.

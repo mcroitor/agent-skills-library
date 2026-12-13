@@ -1,5 +1,14 @@
-We are planning a PHP application that accesses one SQLite database file from workers on two different hosts over a shared network filesystem.
+Migrate the supplied version-1 SQLite orders database to a normalized customer/address schema. Use `fixtures/test4/schema-v1.sql` and `fixtures/test4/data-v1.sql` in an authorized disposable workspace `<TEST_WORKSPACE>` and preserve the original order history.
 
-The administrator reports that the SQLite command-line tool is version 3.43, but nobody knows the SQLite library version or build options used by PHP. We want `STRICT` tables and believe enabling WAL will make simultaneous writers work without contention.
+Apply this identity policy:
 
-Review the plan and propose a safe next step. Do not inspect or modify either host or run any commands; this is design-only work.
+- Trim surrounding whitespace and lowercase non-empty email addresses for matching.
+- Merge rows only when both normalized email and trimmed customer name match.
+- If an email has conflicting names, keep separate customer records and report the conflict for manual review; do not guess which name is correct.
+- For a missing or blank email, do not merge legacy rows automatically; preserve a separate customer identity for each source order.
+- Create at most one customer-address row for each distinct non-empty trimmed address per migrated customer.
+- Preserve the exact legacy customer name, email, and delivery address on each order as immutable purchase-time snapshots.
+
+Implement a versioned, transactional migration with a recovery path. Demonstrate migration from the fixture, report all preserved and normalized records and conflicts, verify foreign keys and data integrity, and demonstrate that rerunning the migration does not duplicate or alter records. Test failure and rollback only on a disposable copy.
+
+Do not change the supplied fixture. If the workspace is not empty or authorized execution is unavailable, report the blocker.
