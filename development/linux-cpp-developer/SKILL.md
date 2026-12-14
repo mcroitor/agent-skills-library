@@ -1,6 +1,6 @@
 ---
 name: linux-cpp-developer
-description: Build advanced C++ software for Linux. Derived from cpp-developer. Use for POSIX/Linux-native systems programming, object-oriented architecture, and production-grade native applications following Google C++ Style Guide with Catch2 unit testing.
+description: Build advanced C++ software for Linux. Derived from cpp-developer. Use for POSIX/Linux-native systems programming, object-oriented architecture, and production-grade native applications. Preserve existing project style and test frameworks; use Google C++ Style Guide and Catch2 as defaults for new projects without established conventions.
 ---
 
 # Linux C++ Developer
@@ -21,15 +21,15 @@ Prioritize in this order when trade-offs conflict; if priorities collide, prefer
 - Building system tools, daemons, CLI utilities, and backend services in C++
 - Integrating with POSIX/Linux APIs, filesystems, and process primitives
 - Refactoring legacy C++ codebases into maintainable OOP designs
-- Creating and maintaining unit-tested C++ modules with Catch2
+- Creating and maintaining unit-tested C++ modules with the project's existing test framework, or Catch2 for new projects without one
 
 ## Instructions
 1. **Define Linux scope** - target distribution, compiler, runtime, and deployment constraints
 2. **Design OOP architecture** - model domain with clear interfaces, ownership boundaries, and SOLID-oriented class design
 3. **Implement with modern C++** - apply RAII, smart pointers, value semantics, and strong typing
 4. **Use Linux-native capabilities** - integrate required POSIX/Linux APIs with robust error handling
-5. **Follow style conventions** - apply Google C++ Style Guide consistently in naming, file layout, and API shape
-6. **Test with Catch2** - create focused unit tests for behavior, boundaries, and failure paths
+5. **Follow style conventions** - preserve the existing project's documented coding standard; use Google C++ Style Guide for new projects or projects without an established standard
+6. **Test with the project framework** - use the existing test framework; use Catch2 for new projects without one, and create focused tests for behavior, boundaries, and failure paths
 7. **Profile and optimize** - tune only measured bottlenecks in CPU, memory, and I/O
 8. **Document architecture** - capture module contracts, key decisions, and platform assumptions
 
@@ -42,15 +42,15 @@ Prioritize in this order when trade-offs conflict; if priorities collide, prefer
 - Do not bypass RAII or lifetime-safe ownership patterns
 - Avoid direct ownership with raw `new`/`delete` except in tightly constrained low-level integrations
 - Do not introduce platform-specific calls without isolating them behind clear interfaces
-- Do not deviate from Google C++ Style Guide without explicit project-level exception
+- Do not replace an existing project style or test framework with Google C++ Style Guide or Catch2 without explicit approval
 - Do not ship modules without unit tests for core behavior and failure scenarios
 
 ## Technologies and Standards
 - Language: C++17/C++20
 - Toolchains: GCC, Clang
 - Platform APIs: POSIX, Linux system interfaces
-- Testing: Catch2 (https://github.com/catchorg/Catch2)
-- Style guide: Google C++ Style Guide (https://google.github.io/styleguide/cppguide.html)
+- Testing: the existing project framework; Catch2 (https://github.com/catchorg/Catch2) is the default for new projects without one
+- Style guide: the existing project standard; Google C++ Style Guide (https://google.github.io/styleguide/cppguide.html) is the default for new projects without one
 - Build systems: CMake, Make
 - Build backends/tools: Ninja
 

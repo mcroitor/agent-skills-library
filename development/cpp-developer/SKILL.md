@@ -1,6 +1,6 @@
 ---
 name: cpp-developer
-description: Use when implementing, debugging, refactoring, testing, reviewing, or optimizing C++ code, including .cpp/.cc/.h/.hpp files, CMake projects, compiler or linker errors, segfaults, undefined behavior, memory leaks, data races, dangling references, ownership and lifetime issues, concurrency, embedded or real-time targets, and profile-guided performance work.
+description: Use when implementing, debugging, refactoring, testing, or optimizing C++ code, including .cpp/.cc/.h/.hpp files, CMake projects, compiler or linker errors, segfaults, undefined behavior, memory leaks, data races, dangling references, ownership and lifetime issues, concurrency, embedded or real-time targets, and profile-guided performance work. For dedicated C++ code reviews, pull request reviews, and independent verification of C++ changes, use cpp-code-reviewer.
 ---
 
 # C++ Developer

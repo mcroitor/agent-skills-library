@@ -141,8 +141,7 @@ Advanced C++ development for Windows with OOP-first architecture and platform-na
 
 - Object-oriented architecture preference
 - High-level programming for Windows OS
-- Google C++ Style Guide compliance
-- Unit testing with Catch2
+- Preserve existing project style and test framework; use Google C++ Style Guide and Catch2 as defaults for new projects without established conventions
 
 #### 3.9. Linux C++ Developer (`development/linux-cpp-developer/SKILL.md`) ⭐ Derived from C++ Developer
 
@@ -150,8 +149,7 @@ Advanced C++ development for Linux with OOP-first architecture and platform-nati
 
 - Object-oriented architecture preference
 - High-level programming for Linux OS
-- Google C++ Style Guide compliance
-- Unit testing with Catch2
+- Preserve existing project style and test framework; use Google C++ Style Guide and Catch2 as defaults for new projects without established conventions
 
 #### 3.10. Implementation Planner (`development/implementation-planner/SKILL.md`)
 
@@ -168,6 +166,15 @@ Design, implementation, and maintenance of SQLite databases.
 - SQLite schema design, migrations, and query optimization
 - Connection configuration and concurrent access
 - File security and consistent backup and recovery
+
+#### 3.12. CMake Builder (`development/cmake-builder/SKILL.md`)
+
+Modern target-based CMake build systems, dependencies, installation, and library export.
+
+- Target-based `CMakeLists.txt` and `CMakePresets.json`
+- Dependency management (`find_package`, `FetchContent`, `vcpkg`, `Conan`)
+- Relocatable library installation and `Config.cmake` export
+- `CTest` and `CPack` integration
 
 ### 4. Documents
 
@@ -338,7 +345,14 @@ Evidence-based review of software changes, code quality, and programming convent
 - Project style rules and applicable best practices
 - Prioritized findings with concrete evidence
 
-#### 6.4. Web Security Reviewer (`testing/web-security-reviewer/SKILL.md`)
+#### 6.4. C++ Code Reviewer (`testing/cpp-code-reviewer/SKILL.md`) ⭐ Specialized review skill
+
+Evidence-based C++ review for correctness and C++-specific memory, lifetime, and concurrency risks.
+
+- Lifetime, ownership, undefined behavior, and resource management
+- Concurrency, exception safety, templates, ABI, and portability
+- Compiler, analyzer, sanitizer, build, and test evidence
+#### 6.5. Web Security Reviewer (`testing/web-security-reviewer/SKILL.md`)
 
 Evidence-based security review of web applications and their trust boundaries.
 
